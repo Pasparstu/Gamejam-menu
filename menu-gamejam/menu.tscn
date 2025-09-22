@@ -1,0 +1,159 @@
+[gd_scene load_steps=15 format=3 uid="uid://d3pdwn7ex52hp"]
+
+[ext_resource type="Script" uid="uid://cbw75syc8jovn" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://cmq8ajb4bldr7" path="res://Textura/cara.png" id="2_mae5d"]
+[ext_resource type="FontFile" uid="uid://d0yiiucwybwd8" path="res://Botones/CalibrationGothicNbpLatin-rYmy.ttf" id="2_ouk20"]
+
+[sub_resource type="Gradient" id="Gradient_ouk20"]
+interpolation_mode = 1
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.6923077, 0.8064516, 0.84615386, 0.9230769, 1)
+colors = PackedColorArray(0.05490196, 0.023529412, 0, 0.99215686, 0.052982714, 0.022555282, 0, 0.9843137, 0.047911197, 0.02009595, 6.016344e-09, 0.9882353, 0.058745183, 0.025554959, 0.017037457, 1, 0.09411005, 0.087745495, 0.078198336, 0.9411765, 0.109871335, 0.1028445, 0.092303984, 1)
+metadata/_snap_enabled = true
+metadata/_snap_count = 13
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mae5d"]
+gradient = SubResource("Gradient_ouk20")
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.75)
+repeat = 2
+metadata/_snap_enabled = true
+metadata/_snap_count = 12
+
+[sub_resource type="FontVariation" id="FontVariation_4hy44"]
+base_font = ExtResource("2_ouk20")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lti8b"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mae5d"]
+bg_color = Color(0.42937255, 0.34119514, 9.62615e-08, 0.62352943)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
+bg_color = Color(0.21960784, 0.14901961, 0.007843138, 0.63529414)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="FontVariation" id="FontVariation_ytr4m"]
+base_font = ExtResource("2_ouk20")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouk20"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ytr4m"]
+bg_color = Color(0.5529412, 0.42745098, 0.02745098, 0.5568628)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l48gv"]
+bg_color = Color(0.21960784, 0.14509805, 0.07058824, 0.58431375)
+border_color = Color(0.35686275, 0.23137255, 0.12156863, 1)
+shadow_color = Color(0, 0, 0, 0.7490196)
+
+[sub_resource type="FontVariation" id="FontVariation_ouk20"]
+base_font = ExtResource("2_ouk20")
+
+[node name="Menu principal" type="Node2D"]
+script = ExtResource("1_lti8b")
+
+[node name="Fondo menu" type="Sprite2D" parent="."]
+position = Vector2(573.25, 327.75)
+scale = Vector2(18.054688, 10.2734375)
+texture = SubResource("GradientTexture2D_mae5d")
+
+[node name="Carademenu" type="Sprite2D" parent="."]
+modulate = Color(0.8901961, 0.7019608, 0.31764707, 0.20784314)
+self_modulate = Color(1, 1, 1, 0.41568628)
+position = Vector2(643.00006, 421.00003)
+scale = Vector2(0.17, 0.17)
+texture = ExtResource("2_mae5d")
+
+[node name="Botones" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 86.0
+offset_top = 22.0
+offset_right = 126.0
+offset_bottom = 62.0
+size_flags_horizontal = 6
+size_flags_vertical = 6
+
+[node name="Botoninicio" type="Button" parent="Botones"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.95
+anchor_top = 10.650001
+anchor_right = 0.95
+anchor_bottom = 10.650001
+offset_left = -37.0
+offset_top = -28.00003
+offset_right = 44.0
+offset_bottom = 27.99997
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.62826794, 0.4766699, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.7664784, 0.60340476, 0.24924782, 1)
+theme_override_colors/font_hover_color = Color(0.52550095, 0.3999568, 0.008817938, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("FontVariation_4hy44")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_lti8b")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4hy44")
+text = "Inicio"
+metadata/_edit_use_anchors_ = true
+
+[node name="Botonsalir" type="Button" parent="Botones"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.9250001
+anchor_top = 12.225
+anchor_right = 0.9250001
+anchor_bottom = 12.225
+offset_left = -50.000004
+offset_top = -38.00003
+offset_right = 49.999996
+offset_bottom = 37.99997
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.6294538, 0.46167946, 0.09143036, 1)
+theme_override_colors/font_pressed_color = Color(0.71479505, 0.53140074, 0.057476938, 1)
+theme_override_colors/font_hover_color = Color(0.5083981, 0.3836605, 0.05335843, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_ouk20")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ytr4m")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l48gv")
+text = "Salir"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 74.0
+offset_top = 166.0
+offset_right = 692.0
+offset_bottom = 301.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.8383037, 0.6577229, 0.023489732, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8235294)
+theme_override_fonts/font = SubResource("FontVariation_ouk20")
+theme_override_font_sizes/font_size = 86
+text = "Fenomeno SPCG"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Botones/Botoninicio" to="." method="_on_botoninicio_pressed"]
+[connection signal="pressed" from="Botones/Botonsalir" to="." method="_on_botonsalir_pressed"]
